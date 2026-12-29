@@ -17,7 +17,7 @@ class Api {
         // this.api_url = process.env.NODE_ENV === "development" ? "https://pavitra-jewels-backend.onrender.com/api" : `https://pavitra-jewels-backend.onrender.com/api`;
         // this.api_url = process.env.NODE_ENV === "development" ? "https://admin.kingster.edu.in/pavitra/api" : `https://admin.kingster.edu.in/pavitra/api`;
 
-        this.api_url = process.env.NODE_ENV === "development" ? "https://pavithra-api.duckdns.org/api" : `https://pavithra-api.duckdns.org/api`;
+        this.api_url = process.env.NODE_ENV === "development" ? "https://pavithra.delicod.com/api" : `https://pavithra.delicod/api`;
         // this.api_url = process.env.NODE_ENV === "development" ? "http://localhost:4000/api" : `http://localhost:4000/api`;
     }
 
