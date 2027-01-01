@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["TEAMID.com.pavithrajewels"],
+      "components": [{ "/": "/prodDescription/*" }]
+    }]
+  }
+}

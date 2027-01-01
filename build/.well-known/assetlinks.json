@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pavithrajewels",
+      "sha256_cert_fingerprints": [
+        "5E:CB:01:EC:D9:29:5A:63:D4:3F:15:84:4D:C7:DD:E4:DB:75:25:79:37:99:F9:1F:CA:F5:FF:00:AC:76:30:3B"
+      ]
+    }
+  }
+]
